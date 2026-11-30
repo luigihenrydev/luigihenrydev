@@ -73,8 +73,15 @@ Também possuo experiência com automação de processos, inteligência artifici
 
 ---
 
-### 📬 Contato
+📬 Contato
 
 <p>
   <a href="mailto:luigihenry2018@gmail.com">
-    <img src="https
+    <img src="https://img.shields.io/badge/Gmail-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/luigi-henry-dev/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+⭐ Sempre aprendendo, desenvolvendo e transformando ideias em soluções.
